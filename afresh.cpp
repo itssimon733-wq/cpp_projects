@@ -25,7 +25,11 @@ void get_marks(int marks[], int size) {
 	for(int i = 0; i < size; ++i) {
 		while(true) {
 		std::cout << "Enter marks 0-100: ";
-		if(!(std::cin >> marks[i])) {
+		std::string input;
+		std::size_t position;
+		std::cin >> input;
+		marks[i] = std::stoi(input, &position);
+		if(position != input.length()) {
 			std::cout << "Invalid input. Try again!\n";
 			std::cin.clear();
 			std::cin.ignore(
