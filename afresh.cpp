@@ -10,7 +10,7 @@ int sum(int marks[], int size) {
 }
 
 double mean(int marks[], int size) {
-	if(size != 0) {
+	if(size > 0) {
 		return static_cast<double>(sum(marks, size))/size;	
 	}
 	return 0.0;
